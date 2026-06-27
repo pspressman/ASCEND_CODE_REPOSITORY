@@ -131,6 +131,6 @@ Layton Aging and Alzheimer's Disease Center'
 ---
 
 *Developed with support from NIH K23 award [NIA K23 AG063900]. Research reported in this repository was supported by the National Institute 
-on Aging of the National Institutes of Health under Award Number K23AG12345. 
+on Aging of the National Institutes of Health under Award Number K23 AG063900. 
 The content is solely the responsibility of the authors and does not necessarily 
 represent the official views of the National Institutes of Health.*
