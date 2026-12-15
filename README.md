@@ -124,7 +124,6 @@ MIT License - see [LICENSE](LICENSE) file.
 ## Contact
 
 Peter Pressman  
-Syntopic Systems LLC  
 OHSU Department of Neurology
 Layton Aging and Alzheimer's Disease Center'
 
