@@ -48,7 +48,8 @@ Use this checklist to ensure successful setup and execution.
 - [ ] If import fails, reinstall:
   ```bash
   source ~/MyDevelopment/Environments/Me_Labeller_venv/ml_env/bin/activate
-  pip install voicespeechhealth
+  # not on PyPI; needs access from Nick Cummins
+  pip install git+https://github.com/nickcummins41/VoiceSpeechHealth.git
   deactivate
   ```
 

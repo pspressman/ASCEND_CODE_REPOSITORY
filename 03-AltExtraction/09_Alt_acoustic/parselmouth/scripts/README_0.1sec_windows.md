@@ -10,13 +10,14 @@ Extracts acoustic features from audio files using 0.1-second sliding windows. Ea
 
 ### Required Packages
 ```bash
-pip install voicespeechhealth
 pip install soundfile
 pip install pandas
 pip install parselmouth
 ```
 
 **VoiceSpeechHealth Installation:**
+
+VoiceSpeechHealth is not on PyPI, so `pip install voicespeechhealth` will not find it. Do not install a package of that name if one appears there. The package is by Nick Cummins and is used here with his permission. Ask him for access:
 ```bash
 pip install git+https://github.com/nickcummins41/VoiceSpeechHealth.git
 ```

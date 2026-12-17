@@ -172,7 +172,8 @@ ML_ENV_PYTHON="$HOME/MyDevelopment/Environments/Me_Labeller_venv/ml_env/bin/pyth
 If this fails, reinstall VoiceSpeechHealth in ml_env:
 ```bash
 source ~/MyDevelopment/Environments/Me_Labeller_venv/ml_env/bin/activate
-pip install voicespeechhealth
+# not on PyPI; needs access from Nick Cummins
+pip install git+https://github.com/nickcummins41/VoiceSpeechHealth.git
 ```
 
 ### Problem: "No WAV files found"

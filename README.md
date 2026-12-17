@@ -117,6 +117,10 @@ Pressman, P. (2025). ASCEND: Automated Speech Comparison Engine for
 Neurocognitive Detection. https://github.com/pspressman/ASCEND_CODE_REPOSITORY
 ```
 
+## Acknowledgments
+
+The Parselmouth feature scripts in `03-AltExtraction/09_Alt_acoustic/parselmouth/` use VoiceSpeechHealth, by Nick Cummins, with his permission. VoiceSpeechHealth is his work and is not covered by the license of this repository.
+
 ## License
 
 MIT License - see [LICENSE](LICENSE) file.
