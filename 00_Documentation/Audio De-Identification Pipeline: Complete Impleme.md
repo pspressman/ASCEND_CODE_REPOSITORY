@@ -16,7 +16,7 @@ python3 -m venv deid_env
 source deid_env/bin/activate  # On Windows: deid_env\Scripts\activate
 
 # Install dependencies
-pip install numpy pandas soundfile librosa parselmouth scipy
+pip install numpy pandas soundfile librosa praat-parselmouth scipy
 ```
 
 ### Required Scripts

@@ -72,7 +72,7 @@ Third-party tools (not included, install separately):
 | Vosk | Offline ASR | https://alphacephei.com/vosk/ |
 | Faster-Whisper | Fast Whisper | https://github.com/SYSTRAN/faster-whisper |
 
-Python dependencies vary by script. Key packages: `librosa`, `parselmouth-praat`, `opensmile`, `torch`, `transformers`, `duckdb`.
+Python dependencies vary by script. Key packages: `librosa`, `praat-parselmouth`, `opensmile`, `torch`, `transformers`, `duckdb`.
 
 ## Setup
 
@@ -86,7 +86,7 @@ Python dependencies vary by script. Key packages: `librosa`, `parselmouth-praat`
 # Example for acoustic extraction
 conda create -n ascend python=3.10
 conda activate ascend
-pip install librosa parselmouth-praat opensmile pandas numpy
+pip install librosa praat-parselmouth opensmile pandas numpy
 ```
 
 ## Usage Notes

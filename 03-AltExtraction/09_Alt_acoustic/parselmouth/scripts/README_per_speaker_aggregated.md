@@ -12,7 +12,7 @@ Extracts acoustic features aggregated across all turns for each speaker in conve
 ```bash
 pip install soundfile
 pip install pandas
-pip install parselmouth
+pip install praat-parselmouth
 pip install numpy
 ```
 

@@ -12,7 +12,7 @@ Extracts acoustic features from audio files using 0.1-second sliding windows. Ea
 ```bash
 pip install soundfile
 pip install pandas
-pip install parselmouth
+pip install praat-parselmouth
 ```
 
 **VoiceSpeechHealth Installation:**

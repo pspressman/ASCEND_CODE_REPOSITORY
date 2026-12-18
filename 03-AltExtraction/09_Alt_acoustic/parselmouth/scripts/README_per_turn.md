@@ -12,7 +12,7 @@ Extracts acoustic features for each speaker turn in conversational audio using p
 ```bash
 pip install soundfile
 pip install pandas
-pip install parselmouth
+pip install praat-parselmouth
 ```
 
 **VoiceSpeechHealth Installation:**
